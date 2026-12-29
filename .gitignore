@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "sistema_gestao_kpi_afaplan_whatsapp_rh_v17.py"
+git branch -M main
+git remote add origin https://github.com/caioflaviocf-netizen/gestao_kpi_afaplan.git
+git push -u origin main
